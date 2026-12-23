@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "mafff13/newimage"
+        DOCKER_IMAGE = "mafff13/demo-project"
         DOCKER_TAG = "${BUILD_NUMBER}"
-        DEPLOY_SERVER = "3.106.136.176"
+        DEPLOY_SERVER = "54.252.17.176"
     }
 
     stages {
@@ -13,7 +13,7 @@ pipeline {
             steps {
                 git branch: 'main',
                     credentialsId: 'git-for-jk',
-                    url: 'https://github.com/mafff-spy13/project-demo.git'
+                    url: 'https://github.com/mafff-spy13/demo-project.git'
             }
         }
 
